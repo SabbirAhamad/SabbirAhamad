@@ -1,4 +1,4 @@
-<img src"https://media.licdn.com/dms/image/v2/D5616AQH76rMp00mx9g/profile-displaybackgroundimage-shrink_350_1400/B56Z9g09mGIQAU-/0/1784035925075?e=1785369600&v=beta&t=bo6cgLWGUEbMMH83movEh-YqpKGJa4sP6dLcTsh2Br4">
+
 
 <h1 align="center">Hi 👋, I'm MD Sabbir Ahamad</h1>
 <h3 align="center">Passionate Web Developer crafting fast, responsive, and user-friendly websites..</h3>
