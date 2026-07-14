@@ -1,5 +1,5 @@
 
-<img src="https://media.licdn.com/dms/image/v2/D5616AQH76rMp00mx9g/profile-displaybackgroundimage-shrink_200_800/B56Z9g09mGIQAQ-/0/1784035925075?e=1785369600&v=beta&t=NETZRVf1G4Go7WXtli3dbI_93TzBlrOnfRhLSAgvDug">
+<img src="https://media.licdn.com/dms/image/v2/D5616AQH76rMp00mx9g/profile-displaybackgroundimage-shrink_200_800/B56Z9g09mGIQAQ-/0/1784035925075?e=1785369600&v=beta&t=NETZRVf1G4Go7WXtli3dbI_93TzBlrOnfRhLSAgvDug" textalign="center">
 <h1 align="center">Hi 👋, I'm MD Sabbir Ahamad</h1>
 <h3 align="center">Passionate Web Developer crafting fast, responsive, and user-friendly websites..</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sabbirahamad&label=Profile%20views&color=0e75b6&style=flat" alt="sabbirahamad" /> </p>
